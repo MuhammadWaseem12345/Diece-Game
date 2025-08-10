@@ -1,0 +1,225 @@
+        * {
+            margin: 0%;
+            padding: 0%;
+        }
+
+        .main-container {
+            width: 100%;
+            height: 100vh;
+            
+           
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #bg-video{
+            position: fixed;
+            right: 0;
+            bottom: 0;
+            min-width: 100%;
+            min-height: 100%;
+            z-index: -1;
+            object-fit: cover;
+        }
+
+        .box1 {
+            width: 380px;
+            height: 450px;
+            background-color: rgb(235, 95, 123);
+            border-radius: 2px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around;
+
+        }
+
+        .box2 {
+            width: 380px;
+            height: 450px;
+            background-color: rgb(114, 20, 39);
+            border-radius: 2px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around;
+
+        }
+
+        .box3 {
+            width: 120px;
+            height: 120px;
+            background-color: rgb(187, 12, 47);
+            border-radius: 2px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around;
+            color: white;
+        }
+
+        .box6 {
+            width: 120px;
+            height: 120px;
+            background-color: rgb(187, 12, 47);
+            border-radius: 2px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around;
+            color: white;
+        }
+
+        #pra1 {
+            font-size: xx-large;
+
+        }
+
+        .pra2 {
+            font-size: xx-large;
+            color: springgreen;
+        }
+
+        .box4 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .box5 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+       
+
+        .pra5 {
+            font-size: 30px;
+            color: whitesmoke;
+        }
+
+        #btn1 {
+            margin-left: 380px;
+            position: absolute;
+            top: 20%;
+            width: 120px;
+            height: 40px;
+            background-color: white;
+            border-radius: 30px;
+        }
+
+        #img1 {
+            margin-left: 380px;
+            position: absolute;
+            top: 30%;
+            width: 80px;
+            height: 80px;
+            outline: none;
+            
+                 animation-name: spin;
+      animation-duration: 0.4s;
+      animation-timing-function: linear;
+      animation-iteration-count: 1; 
+          
+        }
+
+          @keyframes spin {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    }
+    
+
+        #btn2 {
+            margin-left: 380px;
+            position: absolute;
+            top: 50%;
+            width: 120px;
+            height: 40px;
+            background-color: white;
+            border-radius: 30px;
+
+        }
+
+        #btn3 {
+            margin-left: 380px;
+            position: absolute;
+            top: 58%;
+            width: 120px;
+            height: 40px;
+            background-color: white;
+            border-radius: 30px;
+        }
+
+        #btn4 {
+            margin-left: 380px;
+            position: absolute;
+            top: 66%;
+            width: 120px;
+            height: 40px;
+            background-color: white;
+            border-radius: 30px;
+        }
+
+        @media  screen and (max-width:768px){
+               .main-container{
+                 flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                padding-top: 20px;
+                height: 130vh;
+              
+               
+            }
+            
+            .box1, .box2{
+                width: 100%;
+                height: auto;
+                padding-top: 20px;
+            }
+           
+            
+            #btn2,#btn3,#btn4{
+                margin-left: 0;
+                position: relative;
+                top: 0;
+                width: 80%;
+                height: 40px;
+                margin-top: 10px; 
+                margin-bottom: 10px;     
+            } 
+            #btn1{
+                margin-left: 0;
+                position: relative;
+                top: 0;
+                width: 80%;
+                height: 40px;
+                margin-top: 20px; 
+            }
+           #img1{
+            margin-left: 0;
+            position: relative;
+            top: 0;
+            width: 60px;
+            height: 60px;
+            border: none;
+            margin-top: 20px;
+           }
+             .box3 {
+            width:80%;
+            height: 150px;
+  
+        }
+        
+
+        .box6 {
+           width:80%;
+            height: 150px;
+            margin-bottom: 20px;
+            margin-top: 20px;  
+        }
+          
+        }

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <video autoplay muted loop id="bg-video"> 
+        <source src="my-video.mp4" type="video/mp4">
+    </video>
+    <div class="main-container">
+        <div class="box1">
+            <button id="btn1" onclick="reset()" style="cursor: pointer;">New Game</button>
+            <img src="images/mixup.png"  alt ="no diece" id="img1" style="height: 100px; width: 100px; ;">
+            <div class="box4">
+                <p id="pra1">PLAYER 1</p>
+                <span>
+                    <p class="pra2" id="p2">0</p>
+                </span>
+            </div>
+            <div class="box3">
+                <p id="pra4">CURRENT</p>
+                <span>
+                    <p class="pra5" id="p5">0</p>
+                </span>
+            </div>
+            <button id="btn2" onclick="start()" style="cursor: pointer;">ROLL DICE</button>
+            <button id="btn3" style="cursor: pointer;">HOLD</button>
+            <button id="btn4" ondblclick="final_Win()" style="cursor: pointer;">FINAL SCORE</button>
+
+        </div>
+        <div class="box2">
+            <div class="box5">
+                <p id="pra1">PLAYER 2</p>
+                <span>
+                    <p class="pra2" id="pp2">0</p>
+                </span>
+            </div>
+            <div class="box6">
+                <p id="pra4">CURRENT</p>
+                <span>
+                    <p class="pra5" id="pp5">0</p>
+                </span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
